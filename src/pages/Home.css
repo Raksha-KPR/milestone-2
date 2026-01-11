@@ -1,0 +1,51 @@
+.home-page {
+    padding-top: 2rem;
+    padding-bottom: 4rem;
+}
+
+.movies-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+.error-message {
+    text-align: center;
+    color: #ff4444;
+    font-size: 1.2rem;
+    margin-top: 2rem;
+}
+
+.pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+.pagination button {
+    padding: 0.8rem 1.5rem;
+    background-color: var(--color-card-light);
+    border: 1px solid #ccc;
+    border-radius: var(--radius-md);
+    font-size: 1rem;
+    transition: all 0.2s;
+}
+
+body.dark-mode .pagination button {
+    background-color: var(--color-card-dark);
+    color: white;
+    border-color: #4b5563;
+}
+
+.pagination button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.pagination button:not(:disabled):hover {
+    border-color: var(--color-primary);
+    color: var(--color-primary);
+}
